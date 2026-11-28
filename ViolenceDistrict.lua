@@ -45,6 +45,10 @@ local SCRIPTS = {
     [13772394625]    = BASE .. "bladeball.lua",          -- Blade Ball
 }
 
+local GAME_SCRIPTS = {
+    [2153167977]     = BASE .. "formulapex.lua",         -- Formula Apex
+}
+
 local function resolveFs()
     local isf = isfolder or (syn and syn.isfolder)
     local mkf = makefolder or (syn and syn.makefolder)
@@ -806,7 +810,8 @@ if VIOLENCE_DISTRICT_PLACE_IDS[placeId] then
     return
 end
 
-local url = SCRIPTS[placeId]
+local gameId = game.GameId
+local url = SCRIPTS[placeId] or GAME_SCRIPTS[gameId]
 if not url then
     if workspace:FindFirstChild("FavoriteRoomHighlightMock") then
         url = BASE .. "blair.lua"
