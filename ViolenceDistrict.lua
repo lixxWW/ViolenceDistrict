@@ -47,6 +47,7 @@ local SCRIPTS = {
 
 local GAME_SCRIPTS = {
     [2153167977]     = BASE .. "formulapex.lua",         -- Formula Apex
+    [10778230069]    = BASE .. "chessblox.lua",          -- ChessBlox
 }
 
 local function resolveFs()
@@ -822,6 +823,9 @@ if not url then
     elseif workspace:FindFirstChild("Balls") and (workspace:FindFirstChild("Alive") or workspace:FindFirstChild("Dead")) then
         url = BASE .. "bladeball.lua"
         print("[Hypnosis] Game Detected: Blade Ball")
+    elseif workspace:FindFirstChild("ChessTables") then
+        url = BASE .. "chessblox.lua"
+        print("[Hypnosis] Game Detected: ChessBlox")
     else
         local player = Players.LocalPlayer
         local coinBags = player and player:FindFirstChild("PlayerGui")
