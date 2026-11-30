@@ -47,7 +47,6 @@ local SCRIPTS = {
 
 local GAME_SCRIPTS = {
     [2153167977]     = BASE .. "formulapex.lua",         -- Formula Apex
-    [7414497778]     = BASE .. "mtc.lua",                -- Multicrew Tank Combat
 }
 
 local function resolveFs()
